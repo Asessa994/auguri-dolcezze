@@ -1,0 +1,50 @@
+name: Pubblica gli auguri Dolcezze
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica il progetto
+        uses: actions/checkout@v6
+      - name: Verifica il progetto
+        run: |
+          python3 scripts/build.py
+          python3 scripts/check.py
+          node --check src/app.js
+          node tests/page-motion.test.cjs
+      - name: Configura GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Prepara la pagina e gli indirizzi delle anteprime
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: python3 scripts/build.py --site-url "$PAGES_URL" --output _site
+      - name: Carica la pagina
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Pubblica su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

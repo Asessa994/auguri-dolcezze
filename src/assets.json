@@ -1,0 +1,55 @@
+{
+  "assets/fonts/cormorant-garamond-regular.woff": {
+    "mime": "font/woff",
+    "bytes": 29764
+  },
+  "assets/fonts/cormorant-garamond-medium.woff": {
+    "mime": "font/woff",
+    "bytes": 30220
+  },
+  "assets/fonts/cormorant-garamond-italic.woff": {
+    "mime": "font/woff",
+    "bytes": 31364
+  },
+  "assets/fonts/dm-sans-regular.woff": {
+    "mime": "font/woff",
+    "bytes": 20860
+  },
+  "assets/images/grana-carta.png": {
+    "mime": "image/png",
+    "bytes": 11244
+  },
+  "assets/audio/babbo-natale-ho-ho-ho.mp3": {
+    "mime": "audio/mpeg",
+    "bytes": 35236
+  },
+  "assets/audio/natale.mp3": {
+    "mime": "audio/mpeg",
+    "bytes": 1649324,
+    "inline": false
+  },
+  "assets/images/paperella-natale.webp": {
+    "mime": "image/webp",
+    "bytes": 42266
+  },
+  "assets/images/caffe-cioccolato.webp": {
+    "mime": "image/webp",
+    "bytes": 221832
+  },
+  "assets/images/te-spezie.webp": {
+    "mime": "image/webp",
+    "bytes": 252460
+  },
+  "assets/images/dolci-natale.webp": {
+    "mime": "image/webp",
+    "bytes": 280374
+  },
+  "assets/images/slitta-babbo-natale.webp": {
+    "mime": "image/webp",
+    "bytes": 211348
+  },
+  "assets/images/albero-origami.webp": {
+    "mime": "image/webp",
+    "bytes": 179280
+  }
+}
