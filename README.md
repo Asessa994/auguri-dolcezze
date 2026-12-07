@@ -22,6 +22,8 @@ Aprire `http://localhost:8000`.
 
 ## Pubblicazione su GitHub Pages
 
+> Nota: in questo repository il workflow `.github/workflows/pages.yml` non è incluso, perché il sito viene pubblicato altrove. Per usare GitHub Pages va ricreato (vedi la documentazione GitHub in fondo).
+
 1. Estrarre lo ZIP e aprire la cartella `dolcezze-github`.
 2. Creare un repository su GitHub, per esempio `dolcezze-natale`. Per GitHub Free, scegliere un repository pubblico per utilizzare Pages.
 3. Caricare il contenuto della cartella, compresi `index.html`, `assets`, `src`, `scripts`, `tests`, `project.json`, `.nojekyll` e `.github`. Caricare i file estratti, non lo ZIP. `index.html` deve essere nella radice del repository.
